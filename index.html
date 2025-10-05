@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>P2P Video Call</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Simple P2P Video Call</h1>
+
+  <div class="videos">
+    <video id="localVideo" autoplay playsinline muted></video>
+    <video id="remoteVideo" autoplay playsinline></video>
+  </div>
+
+  <div class="buttons">
+    <button id="startBtn">🎥 Start Camera</button>
+    <button id="callBtn">📞 Create Offer</button>
+    <button id="answerBtn">💬 Answer Offer</button>
+  </div>
+
+  <div class="text-boxes">
+    <textarea id="offerBox" placeholder="Offer (copy/paste here)"></textarea>
+    <textarea id="answerBox" placeholder="Answer (copy/paste here)"></textarea>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
